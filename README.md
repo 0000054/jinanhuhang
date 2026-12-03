@@ -18,13 +18,7 @@
 3. 选择“加载已解压的扩展程序”，并选择仓库目录。
 4. 打开网页后点击工具栏中的“暨南护航”查看扫描结果。
 
-扩展在普通网页上运行不需要文件 URL 权限。要测试 `demo-pages/` 中的演示页面，可在仓库根目录运行：
-
-```powershell
-py -m http.server 8080 --directory demo-pages
-```
-
-然后访问 `http://localhost:8080/` 下的演示页面。
+扩展在普通网页上运行不需要文件 URL 权限。演示页面在分支 `feature/demo-pages` 上，合并回 main 之前不在当前分支。
 
 ## 开发与测试
 
@@ -44,7 +38,7 @@ npm test
 - `src/popup/`：当前页面结果。
 - `src/options/`：扩展设置。
 - `test/`：规则回归测试。
-- `demo-pages/`：仅用于本地测试的静态演示页面。
+- `demo-pages/`：静态演示页面，目前在分支 `feature/demo-pages` 上，合并回 main 之前不包含在 main 中。
 
 ## 隐私
 
