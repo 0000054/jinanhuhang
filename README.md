@@ -39,6 +39,7 @@ npm test
 - `src/options/`：扩展设置。
 - `test/`：规则回归测试。
 - `demo-pages/`：静态演示页面，目前在分支 `feature/demo-pages` 上，合并回 main 之前不包含在 main 中。
+- `docs/团队协作规范.md`：分支策略、提交频率和代码审查要求。
 
 ## 隐私
 
